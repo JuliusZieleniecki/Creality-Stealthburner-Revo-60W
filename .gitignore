@@ -1,0 +1,24 @@
+# Old printer config backups
+printer-*.cfg
+# Auto flow backups
+auto_flow.cfg.backup.*
+auto_flow_defaults.cfg.backup.*
+auto_flow_defaults.cfg.bak
+auto_flow_user.cfg.backup.*
+# Material profile backups
+material_profiles.cfg.backup.*
+material_profiles_defaults.cfg.backup.*
+# Old config zips
+config-*.zip
+# Moonraker backup
+.moonraker.conf.bkp
+# Misc backups
+printer.cfg.bak
+macros.cfg.bak
+nano.save
+# Shake&Tune results (large PNGs)
+ShakeTune_results/
+# Old shaper PNGs
+shaper_*.png
+# Variables file (runtime state)
+variables.cfg
